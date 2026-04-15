@@ -1,0 +1,170 @@
+🎯 PROJECT TITLE
+
+Glass Floor — Interactive Narrative Experience
+
+🧠 CORE TASK
+
+Build a choice-based interactive web experience (visual novel style) based on the provided script.
+
+The experience should follow a 7-scene narrative structure with branching choices that accumulate into different endings.
+
+The story explores:
+
+Status
+Comparison
+Validation
+Arrival Fallacy
+Identity
+📖 STORY SOURCE
+
+Use the provided script document as the primary content source:
+
+Scenes
+Dialogue
+Choices
+Ending logic
+
+Important:
+
+Do NOT simplify the writing
+Preserve tone (quiet, introspective, psychological)
+Maintain pacing and pauses
+🎮 INTERACTION SYSTEM
+
+Each scene contains a choice with 3 options:
+
+Choice Types:
+Reinforces
+Supports status/comparison system
+Performance-based response
+Neutral
+Passive / avoids depth
+Lets moment pass
+Rebels
+Questions system
+Honest / reflective response
+⚙️ LOGIC SYSTEM
+
+Create a hidden variable:
+
+choice_score
+
+Rules:
+
+Reinforces = +0
+Neutral = +1
+Rebels = +2
+
+At the end:
+
+Mostly Reinforces → Ending A
+Mixed / Neutral → Ending B
+Mostly Rebels → Ending C
+
+⚠️ IMPORTANT:
+
+Do NOT show score to user
+No feedback after each choice
+🧩 STRUCTURE
+Scenes:
+Daniel — Arrival Fallacy
+Sara — Validation Loop
+Rohan — Competence Trap
+Daniel — Moving Goalpost + Parking Garage
+Sara — Performance + Dinner
+Rohan — Downward Comparison (HINGE)
+Final Scene — Apartment + Sketchbook
+🎬 UI FLOW
+Each Scene:
+Background illustration
+Dialogue text (center or bottom)
+Character name label
+Choice buttons (3 options)
+
+Flow:
+
+Read scene
+Click choice
+Transition to next scene
+🎨 VISUAL SYSTEM (VERY IMPORTANT)
+
+Use assets from /assets folder:
+
+ENVIRONMENTS:
+Maya's Apartment.jpeg
+Therapy Room.jpeg
+Parking Garage.jpeg
+Practice Kitchen.jpeg
+The Dinner.jpeg
+CHARACTER VISUALS:
+maya
+daniel
+sara
+rahul (Rohan)
+
+Use:
+
+simple illustrations / overlays
+silhouettes or minimal character presence
+🌿 MOTIFS (MUST IMPLEMENT)
+
+From visual system :
+
+Plant progression:
+Dead → Drying → Alive
+(Use: Plant-Dead.jpeg → Plant-Drying.jpeg → Plant-Riped.jpeg)
+Phone behavior:
+Face up = inside system
+Face down = awareness
+Sketchbook:
+Visible early (not used)
+Used only in final scene
+Coffee ritual:
+Standing → final scene breaks pattern
+🎨 DESIGN STYLE
+Minimal, calm, introspective
+Soft neutral colors (beige, grey, off-white)
+Clean typography
+Lots of whitespace
+
+NO:
+
+flashy UI
+game-like effects
+scoring indicators
+🎭 CHARACTER DIRECTION
+
+Follow visual tone :
+
+Maya → subtle, unreadable, posture-based
+Daniel → composed, controlled
+Sara → expressive but curated
+Rohan → relaxed, honest
+🎥 TRANSITIONS
+Fade in / fade out between scenes
+Slow pacing
+Optional subtle typewriter text effect
+🎯 ENDINGS
+Ending A (Reinforces)
+Maya continues working
+Stays in system
+Sketchbook NOT opened
+Ending B (Neutral)
+Small shift
+Uncertain
+Sketchbook held but not opened
+Ending C (Rebels)
+Maya opens sketchbook
+Draws without thinking of outcome
+Focus on process over validation
+🧠 EXPERIENCE GOAL
+
+The user should:
+
+Not feel like they are playing a game
+Feel like they are reading themselves
+Recognize their own behavior patterns
+⚡ FINAL INSTRUCTION
+
+The experience should feel like a quiet psychological mirror, not a game.
+Every choice should feel small, but meaningful in hindsight.

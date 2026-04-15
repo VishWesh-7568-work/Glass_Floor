@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Floor</title>
+    <!-- Google Fonts for Modern Minimalist Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <button id="restart-btn" onclick="resetGame()">Restart</button>
+
+    <div id="background-container">
+        <div id="background-image"></div>
+        <div id="background-overlay"></div>
+    </div>
+
+    <div id="app-container">
+        <!-- Visual Novel Scene Area -->
+        <main id="scene-container" class="fade-in">
+            <div id="scene-content">
+                <div id="portrait-container">
+                    <img id="character-portrait" src="" alt="Portrait">
+                </div>
+
+                <div id="text-layout">
+                    <div id="story-text-container">
+                        <!-- Text elements will be dynamically injected here -->
+                    </div>
+
+                    <div id="choices-container" class="hidden">
+                        <!-- Choice buttons will be dynamically injected here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="content.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
